@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases - Internet Fundamentals</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <a class="back" href="../index.html">Back to my WEB110 assignments</a>
+        <a class="site-name" href="index.html">INTERNET FUNDAMENTALS</a>
+        <span class="author">by Javier Chacin</span>
+    </header>
+
+    <main>
+        <h1>Databases</h1>
+
+        <nav class="navbox" aria-label="Pages">
+            <p class="navbox-title">Internet Fundamentals</p>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="internet.html">The Internet and Networks</a></li>
+                <li><a href="html-css.html">HTML &amp; CSS</a></li>
+                <li><a href="graphics.html">Graphics and Multimedia</a></li>
+                <li><a href="accessibility.html">Web Accessibility</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><strong>Databases</strong></li>
+            </ol>
+        </nav>
+
+        <img src="database.jpg" alt="A long hallway of computer servers in a data center">
+
+        <p>A database is an organized collection of data. Most databases use SQL (Structured Query Language). SELECT gets data from a table, and INSERT, UPDATE, and DELETE add, change, and remove data.</p>
+
+        <h2>SQL Statements I Used</h2>
+        <p>These are the SQL statements I used in the W3Schools SQL TryIt Editor:</p>
+        <p>Code:</p>
+        <pre><code>-- Get data
+SELECT * FROM CUSTOMERS;
+SELECT CustomerID, CustomerName FROM CUSTOMERS;
+SELECT CustomerName, Address, City, PostalCode FROM CUSTOMERS WHERE Country = 'UK';
+SELECT ContactName, CustomerName FROM CUSTOMERS ORDER BY ContactName;
+
+-- Count and group data
+SELECT COUNT(*) FROM CUSTOMERS;
+SELECT Country, COUNT(*) FROM CUSTOMERS GROUP BY Country;
+SELECT Country, COUNT(*) FROM CUSTOMERS GROUP BY Country ORDER BY COUNT(*) DESC, Country;
+SELECT Country, COUNT(*) FROM CUSTOMERS GROUP BY Country HAVING COUNT(*) &gt; 10 ORDER BY COUNT(*) DESC, Country;
+
+-- Add, change, and remove data
+INSERT INTO SHIPPERS (ShipperID, ShipperName, Phone) VALUES (4, 'On Time Delivery', '(503) 555 0123');
+UPDATE PRODUCTS SET Price = Price + 1;
+UPDATE PRODUCTS SET Price = Price - 1;
+UPDATE SHIPPERS SET ShipperName = 'On-Time Delivery' WHERE ShipperID = 4;
+DELETE FROM SHIPPERS WHERE ShipperID = 4;</code></pre>
+
+        <h2>Example Result</h2>
+        <p>After my INSERT statement, the SHIPPERS table had a new row, number 4. Here is the table as an HTML table:</p>
+        <p>Example:</p>
+        <table>
+            <caption>SHIPPERS table</caption>
+            <tr>
+                <th>ShipperID</th>
+                <th>ShipperName</th>
+                <th>Phone</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Speedy Express</td>
+                <td>(503) 555-9831</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>United Package</td>
+                <td>(503) 555-3199</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Federal Shipping</td>
+                <td>(503) 555-9931</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>On Time Delivery</td>
+                <td>(503) 555 0123</td>
+            </tr>
+        </table>
+
+        <p>Code:</p>
+        <pre><code>&lt;table&gt;
+    &lt;caption&gt;SHIPPERS table&lt;/caption&gt;
+    &lt;tr&gt;
+        &lt;th&gt;ShipperID&lt;/th&gt;
+        &lt;th&gt;ShipperName&lt;/th&gt;
+        &lt;th&gt;Phone&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;1&lt;/td&gt;
+        &lt;td&gt;Speedy Express&lt;/td&gt;
+        &lt;td&gt;(503) 555-9831&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;2&lt;/td&gt;
+        &lt;td&gt;United Package&lt;/td&gt;
+        &lt;td&gt;(503) 555-3199&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;3&lt;/td&gt;
+        &lt;td&gt;Federal Shipping&lt;/td&gt;
+        &lt;td&gt;(503) 555-9931&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;4&lt;/td&gt;
+        &lt;td&gt;On Time Delivery&lt;/td&gt;
+        &lt;td&gt;(503) 555 0123&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+        <p>I learned basic SQL commands, and I learned that many websites keep their information in databases like MySQL. This is important for a web designer because many websites, like online stores and social media, show information from a database, so I need to understand where the data comes from.</p>
+    </main>
+
+    <footer>
+        <p>This website was made by Javier Chacin for WEB110 at Harper College. The information comes from the <a href="https://en.wikiversity.org/wiki/Internet_Fundamentals">Internet Fundamentals</a> course on Wikiversity.</p>
+    </footer>
+</body>
+</html>

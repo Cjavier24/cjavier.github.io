@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphics and Multimedia - Internet Fundamentals</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <a class="back" href="../index.html">Back to my WEB110 assignments</a>
+        <a class="site-name" href="index.html">INTERNET FUNDAMENTALS</a>
+        <span class="author">by Javier Chacin</span>
+    </header>
+
+    <main>
+        <h1>Graphics and Multimedia</h1>
+
+        <nav class="navbox" aria-label="Pages">
+            <p class="navbox-title">Internet Fundamentals</p>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="internet.html">The Internet and Networks</a></li>
+                <li><a href="html-css.html">HTML &amp; CSS</a></li>
+                <li><strong>Graphics and Multimedia</strong></li>
+                <li><a href="accessibility.html">Web Accessibility</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><a href="databases.html">Databases</a></li>
+            </ol>
+        </nav>
+
+        <img src="browser.jpg" alt="A person using Google in a web browser on a laptop">
+
+        <p>Raster images, like photos, are made of pixels, and they lose quality when you make them bigger. Vector images are made of shapes and lines, so they stay sharp at any size. The &lt;img&gt; tag adds an image to a page, and the alt attribute describes the image.</p>
+        <h2>Raster Image</h2>
+        <p>Example:</p>
+        <img src="../raster.png" alt="Advertisement for a music app">
+
+        <p>Code:</p>
+        <pre><code>&lt;img src="../raster.png" alt="Advertisement for a music app"&gt;</code></pre>
+
+        <h2>Vector Image</h2>
+        <p>Example:</p>
+        <img class="small" src="vector.svg" alt="A happy skull">
+
+        <p>Code:</p>
+        <pre><code>&lt;img class="small" src="vector.svg" alt="A happy skull"&gt;</code></pre>
+
+        <h2>YouTube Video</h2>
+        <p>Example:</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/5x9cq_EPM9s" title="Best shadow puppets ever" allowfullscreen></iframe>
+
+        <p>Code:</p>
+        <pre><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/5x9cq_EPM9s" title="Best shadow puppets ever" allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+
+        <h2>Audio</h2>
+        <p>Example:</p>
+        <audio controls>
+            <source src="https://media.w3.org/2010/05/sound/sound_5.mp3" type="audio/mpeg">
+            <source src="https://media.w3.org/2010/05/sound/sound_5.oga" type="audio/ogg">
+            Your browser does not support the audio tag.
+        </audio>
+
+        <p>Code:</p>
+        <pre><code>&lt;audio controls&gt;
+    &lt;source src="https://media.w3.org/2010/05/sound/sound_5.mp3" type="audio/mpeg"&gt;
+    &lt;source src="https://media.w3.org/2010/05/sound/sound_5.oga" type="audio/ogg"&gt;
+    Your browser does not support the audio tag.
+&lt;/audio&gt;</code></pre>
+
+        <h2>Video</h2>
+        <p>Example:</p>
+        <video controls width="400">
+            <source src="https://media.w3.org/2010/05/video/movie_300.webm" type="video/webm">
+            <source src="https://media.w3.org/2010/05/video/movie_300.ogv" type="video/ogg">
+            <source src="https://media.w3.org/2010/05/video/movie_300.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <p>Code:</p>
+        <pre><code>&lt;video controls width="400"&gt;
+    &lt;source src="https://media.w3.org/2010/05/video/movie_300.webm" type="video/webm"&gt;
+    &lt;source src="https://media.w3.org/2010/05/video/movie_300.ogv" type="video/ogg"&gt;
+    &lt;source src="https://media.w3.org/2010/05/video/movie_300.mp4" type="video/mp4"&gt;
+    Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+
+        <p>I learned the difference between raster and vector images, and how to add audio, video, and YouTube videos to a web page. This is important for a web designer because choosing the right image type keeps a website fast and sharp: photos work best as raster images, and logos and icons work best as vector images.</p>
+    </main>
+
+    <footer>
+        <p>This website was made by Javier Chacin for WEB110 at Harper College. The information comes from the <a href="https://en.wikiversity.org/wiki/Internet_Fundamentals">Internet Fundamentals</a> course on Wikiversity.</p>
+    </footer>
+</body>
+</html>

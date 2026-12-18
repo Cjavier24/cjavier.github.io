@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML &amp; CSS - Internet Fundamentals</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <style>
+        h1 {
+            font-size: 36px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a class="back" href="../index.html">Back to my WEB110 assignments</a>
+        <a class="site-name" href="index.html">INTERNET FUNDAMENTALS</a>
+        <span class="author">by Javier Chacin</span>
+    </header>
+
+    <main>
+        <h1>HTML &amp; CSS</h1>
+
+        <nav class="navbox" aria-label="Pages">
+            <p class="navbox-title">Internet Fundamentals</p>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="internet.html">The Internet and Networks</a></li>
+                <li><strong>HTML &amp; CSS</strong></li>
+                <li><a href="graphics.html">Graphics and Multimedia</a></li>
+                <li><a href="accessibility.html">Web Accessibility</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><a href="databases.html">Databases</a></li>
+            </ol>
+        </nav>
+
+        <img src="website.jpg" alt="A person looking at a website on a laptop">
+
+        <h2>HTML</h2>
+        <p>HTML (Hypertext Markup Language) is the standard language for making web pages. HTML uses tags with angle brackets, like &lt;h1&gt; and &lt;p&gt;. The browser does not show the tags, but it uses them to understand the content.</p>
+
+        <h3>Basic Page Structure</h3>
+        <p>Every web page starts with basic tags like these:</p>
+        <p>Example: this page uses the same structure. Right-click this page and choose "View page source" to see its code.</p>
+        <p>Code:</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+    &lt;link href="style.css" rel="stylesheet" type="text/css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;My Page&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+    &lt;a href="page2.html"&gt;This is a link&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <p>I learned how to build the structure of a web page with headings, paragraphs, lists, links, and images. This is important for a web designer because HTML is the base of every website, and good structure helps search engines and screen readers understand the page. I also built my first website from scratch: <a href="https://cjavier24.github.io/bestchesswebsites/">Best Chess Websites</a>.</p>
+
+        <h2>CSS</h2>
+        <p>CSS (Cascading Style Sheets) controls how a web page looks, like the layout, colors, and fonts. CSS keeps the style separate from the content. There are three ways to add CSS, and this page uses all three.</p>
+
+        <h3>External CSS</h3>
+        <p>All the pages on this website use the same CSS file, style.css. Each page connects to it with a link tag in the head.</p>
+        <p>Example: the dark colors, the fonts, and the box on the right of every page all come from style.css.</p>
+        <p>Code:</p>
+        <pre><code>&lt;link href="style.css" rel="stylesheet" type="text/css"&gt;</code></pre>
+
+        <h3>Internal CSS</h3>
+        <p>Internal CSS goes inside a style tag in the head, and it only changes one page.</p>
+        <p>Example: the title "HTML &amp; CSS" at the top of this page is bigger than the titles on the other pages.</p>
+        <p>Code:</p>
+        <pre><code>&lt;style&gt;
+    h1 {
+        font-size: 36px;
+    }
+&lt;/style&gt;</code></pre>
+
+        <h3>Inline CSS</h3>
+        <p>Inline CSS goes inside one tag with the style attribute:</p>
+        <p>Example:</p>
+        <p style="font-size: 20px; font-style: italic;">This paragraph uses inline CSS.</p>
+
+        <p>Code:</p>
+        <pre><code>&lt;p style="font-size: 20px; font-style: italic;"&gt;This paragraph uses inline CSS.&lt;/p&gt;</code></pre>
+
+        <p>I learned that one CSS file can style a whole website, and that internal and inline CSS can change one page or one element. This is important for a web designer because CSS is how I turn my designs into real web pages, with the colors, fonts, and layout I choose.</p>
+    </main>
+
+    <footer>
+        <p>This website was made by Javier Chacin for WEB110 at Harper College. The information comes from the <a href="https://en.wikiversity.org/wiki/Internet_Fundamentals">Internet Fundamentals</a> course on Wikiversity.</p>
+    </footer>
+</body>
+</html>

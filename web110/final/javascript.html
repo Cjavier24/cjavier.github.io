@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Internet Fundamentals</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <a class="back" href="../index.html">Back to my WEB110 assignments</a>
+        <a class="site-name" href="index.html">INTERNET FUNDAMENTALS</a>
+        <span class="author">by Javier Chacin</span>
+    </header>
+
+    <main>
+        <h1>JavaScript</h1>
+
+        <nav class="navbox" aria-label="Pages">
+            <p class="navbox-title">Internet Fundamentals</p>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="internet.html">The Internet and Networks</a></li>
+                <li><a href="html-css.html">HTML &amp; CSS</a></li>
+                <li><a href="graphics.html">Graphics and Multimedia</a></li>
+                <li><a href="accessibility.html">Web Accessibility</a></li>
+                <li><strong>JavaScript</strong></li>
+                <li><a href="databases.html">Databases</a></li>
+            </ol>
+        </nav>
+
+        <img src="coding.jpg" alt="Colorful JavaScript code on a computer screen">
+
+        <p>JavaScript is a programming language. Together with HTML and CSS, it is one of the three main technologies of the web. JavaScript makes web pages interactive, and all modern web browsers can run it.</p>
+
+        <h2>My Name</h2>
+        <p>JavaScript can write text into an element on the page:</p>
+        <p>Example:</p>
+        <p id="name"></p>
+
+        <script>
+            document.getElementById("name").innerHTML = "This website was made by Javier Chacin.";
+        </script>
+
+        <p>Code:</p>
+        <pre><code>&lt;p id="name"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+    document.getElementById("name").innerHTML = "This website was made by Javier Chacin.";
+&lt;/script&gt;</code></pre>
+
+        <h2>Clock</h2>
+        <p>This clock shows the date and time, and it updates every second:</p>
+        <p>Example:</p>
+        <p id="clock"></p>
+
+        <script>
+            function showTime() {
+                const d = new Date();
+                document.getElementById("clock").innerHTML = d.toLocaleString();
+            }
+            showTime();
+            setInterval(showTime, 1000);
+        </script>
+
+        <p>Code:</p>
+        <pre><code>&lt;p id="clock"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+    function showTime() {
+        const d = new Date();
+        document.getElementById("clock").innerHTML = d.toLocaleString();
+    }
+    showTime();
+    setInterval(showTime, 1000);
+&lt;/script&gt;</code></pre>
+
+        <h2>Canvas</h2>
+        <p>JavaScript can draw shapes and text on a canvas:</p>
+        <p>Example:</p>
+        <canvas id="myCanvas" width="300" height="100" role="img" aria-label="Three colored squares and my name"></canvas>
+
+        <script>
+            const ctx = document.getElementById("myCanvas").getContext("2d");
+            ctx.fillStyle = "royalblue";
+            ctx.fillRect(10, 25, 50, 50);
+            ctx.fillStyle = "orange";
+            ctx.fillRect(70, 25, 50, 50);
+            ctx.fillStyle = "mediumseagreen";
+            ctx.fillRect(130, 25, 50, 50);
+            ctx.fillStyle = "white";
+            ctx.font = "16px Arial";
+            ctx.fillText("Javier Chacin", 190, 55);
+        </script>
+
+        <p>Code:</p>
+        <pre><code>&lt;canvas id="myCanvas" width="300" height="100" role="img" aria-label="Three colored squares and my name"&gt;&lt;/canvas&gt;
+
+&lt;script&gt;
+    const ctx = document.getElementById("myCanvas").getContext("2d");
+    ctx.fillStyle = "royalblue";
+    ctx.fillRect(10, 25, 50, 50);
+    ctx.fillStyle = "orange";
+    ctx.fillRect(70, 25, 50, 50);
+    ctx.fillStyle = "mediumseagreen";
+    ctx.fillRect(130, 25, 50, 50);
+    ctx.fillStyle = "white";
+    ctx.font = "16px Arial";
+    ctx.fillText("Javier Chacin", 190, 55);
+&lt;/script&gt;</code></pre>
+
+        <h2>Button</h2>
+        <p>Click the button, and JavaScript will add a message to this page:</p>
+        <p>Example:</p>
+        <button onclick="showMessage()">Click me</button>
+        <p id="message"></p>
+
+        <script>
+            function showMessage() {
+                document.getElementById("message").innerHTML = "Hello! JavaScript added this message.";
+            }
+        </script>
+
+        <p>Code:</p>
+        <pre><code>&lt;button onclick="showMessage()"&gt;Click me&lt;/button&gt;
+&lt;p id="message"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+    function showMessage() {
+        document.getElementById("message").innerHTML = "Hello! JavaScript added this message.";
+    }
+&lt;/script&gt;</code></pre>
+
+        <p>I learned that JavaScript can change a web page after it loads, without making a new page. This is important for a web designer because users expect websites to respond when they click or type, and JavaScript makes that possible.</p>
+    </main>
+
+    <footer>
+        <p>This website was made by Javier Chacin for WEB110 at Harper College. The information comes from the <a href="https://en.wikiversity.org/wiki/Internet_Fundamentals">Internet Fundamentals</a> course on Wikiversity.</p>
+    </footer>
+</body>
+</html>

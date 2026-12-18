@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Accessibility - Internet Fundamentals</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <a class="back" href="../index.html">Back to my WEB110 assignments</a>
+        <a class="site-name" href="index.html">INTERNET FUNDAMENTALS</a>
+        <span class="author">by Javier Chacin</span>
+    </header>
+
+    <main>
+        <h1>Web Accessibility</h1>
+
+        <nav class="navbox" aria-label="Pages">
+            <p class="navbox-title">Internet Fundamentals</p>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="internet.html">The Internet and Networks</a></li>
+                <li><a href="html-css.html">HTML &amp; CSS</a></li>
+                <li><a href="graphics.html">Graphics and Multimedia</a></li>
+                <li><strong>Web Accessibility</strong></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><a href="databases.html">Databases</a></li>
+            </ol>
+        </nav>
+
+        <img src="accessibility.jpg" alt="A smiling man in a wheelchair using a laptop">
+
+        <p>Web accessibility means a website has no barriers, so people with disabilities can use it too. Some people use assistive technology, like screen readers, screen magnifiers, or captions. The W3C wrote the Web Content Accessibility Guidelines (WCAG).</p>
+        <p>These are some of the things I did to make this website accessible.</p>
+
+        <h2>Page Language</h2>
+        <p>The lang attribute tells screen readers which language to use, so they pronounce the words correctly. Every page on this website starts with &lt;html lang="en"&gt; for English. You can also change the language of one element. A screen reader reads this sentence with Spanish pronunciation:</p>
+        <p>Example:</p>
+        <p lang="es">Hola, me llamo Javier.</p>
+
+        <p>Code:</p>
+        <pre><code>&lt;p lang="es"&gt;Hola, me llamo Javier.&lt;/p&gt;</code></pre>
+
+        <h2>Alt Text</h2>
+        <p>Every image has alt text that describes it for people who cannot see it. Screen readers read the alt text out loud:</p>
+        <p>Example:</p>
+        <img src="browser.jpg" alt="A person using Google in a web browser on a laptop">
+
+        <p>Code:</p>
+        <pre><code>&lt;img src="browser.jpg" alt="A person using Google in a web browser on a laptop"&gt;</code></pre>
+
+        <p>If an image cannot load, the browser shows the alt text instead:</p>
+        <p>Example:</p>
+        <img src="missing-image.jpg" alt="This text shows because the image could not load">
+
+        <p>Code:</p>
+        <pre><code>&lt;img src="missing-image.jpg" alt="This text shows because the image could not load"&gt;</code></pre>
+
+        <h2>Titles and Labels</h2>
+        <p>The YouTube video has a title, so screen readers can say what the video is about:</p>
+        <p>Example:</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/5x9cq_EPM9s" title="Best shadow puppets ever" allowfullscreen></iframe>
+
+        <p>Code:</p>
+        <pre><code>&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/5x9cq_EPM9s" title="Best shadow puppets ever" allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+
+        <p>Screen readers cannot see a drawing on a canvas, so the canvas has a label (aria-label) that describes it:</p>
+        <p>Example:</p>
+        <canvas id="myCanvas" width="300" height="100" role="img" aria-label="Three colored squares and my name"></canvas>
+
+        <script>
+            const ctx = document.getElementById("myCanvas").getContext("2d");
+            ctx.fillStyle = "royalblue";
+            ctx.fillRect(10, 25, 50, 50);
+            ctx.fillStyle = "orange";
+            ctx.fillRect(70, 25, 50, 50);
+            ctx.fillStyle = "mediumseagreen";
+            ctx.fillRect(130, 25, 50, 50);
+            ctx.fillStyle = "white";
+            ctx.font = "16px Arial";
+            ctx.fillText("Javier Chacin", 190, 55);
+        </script>
+
+        <p>Code:</p>
+        <pre><code>&lt;canvas id="myCanvas" width="300" height="100" role="img" aria-label="Three colored squares and my name"&gt;&lt;/canvas&gt;
+
+&lt;script&gt;
+    const ctx = document.getElementById("myCanvas").getContext("2d");
+    ctx.fillStyle = "royalblue";
+    ctx.fillRect(10, 25, 50, 50);
+    ctx.fillStyle = "orange";
+    ctx.fillRect(70, 25, 50, 50);
+    ctx.fillStyle = "mediumseagreen";
+    ctx.fillRect(130, 25, 50, 50);
+    ctx.fillStyle = "white";
+    ctx.font = "16px Arial";
+    ctx.fillText("Javier Chacin", 190, 55);
+&lt;/script&gt;</code></pre>
+
+        <h2>Strong Contrast</h2>
+        <p>Text needs strong contrast with its background, so it is easy to read. Compare these two examples:</p>
+        <p>Example:</p>
+        <p style="background-color: #101418; color: #eaecf0; border: 1px solid #72777d; padding: 10px;">Good contrast: light text on a dark background is easy to read.</p>
+        <p style="background-color: #101418; color: #3a3f45; border: 1px solid #72777d; padding: 10px;">Poor contrast: dark gray text on a dark background is hard to read.</p>
+
+        <p>Code:</p>
+        <pre><code>&lt;p style="background-color: #101418; color: #eaecf0; border: 1px solid #72777d; padding: 10px;"&gt;Good contrast: light text on a dark background is easy to read.&lt;/p&gt;
+&lt;p style="background-color: #101418; color: #3a3f45; border: 1px solid #72777d; padding: 10px;"&gt;Poor contrast: dark gray text on a dark background is hard to read.&lt;/p&gt;</code></pre>
+
+        <p>This website uses light gray text on a very dark background:</p>
+        <p>Code:</p>
+        <pre><code>body {
+    background-color: #101418;
+    color: #eaecf0;
+}</code></pre>
+
+        <p>I learned that accessibility is very important for my future as a UX/UI designer. This is important for a web designer because a good website must work for everyone, including people with disabilities, and in many countries it is also the law.</p>
+    </main>
+
+    <footer>
+        <p>This website was made by Javier Chacin for WEB110 at Harper College. The information comes from the <a href="https://en.wikiversity.org/wiki/Internet_Fundamentals">Internet Fundamentals</a> course on Wikiversity.</p>
+    </footer>
+</body>
+</html>
